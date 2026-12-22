@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Kebayoran Baru → Edinburgh ✿</title>
+    <meta
+      name="description"
+      content="A farewell note and a blooming 3D ASCII tulip bouquet from Kebayoran Baru to Edinburgh."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@300;400;500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="bouquet-canvas" aria-label="3D ASCII tulip bouquet animation"></canvas>
+
+    <!-- Stage 1: Poetic Farewell Letter Card -->
+    <main id="greeting-stage" class="greeting-stage" aria-live="polite">
+      <section class="letter-card" aria-label="Farewell letter">
+        <div class="card-ornament" aria-hidden="true"><span>· ·</span>✿<span>· ·</span></div>
+        <p id="greet-to" class="greet-to">Kebayoran Baru → Edinburgh</p>
+        <h1 id="greet-title" class="greet-title">For You, Before You Go...</h1>
+        <div class="card-divider" aria-hidden="true">✦</div>
+        <div id="greet-msg" class="greet-msg"></div>
+        <p id="greet-from" class="greet-from"></p>
+        <button id="open-bouquet-btn" class="open-btn" type="button">
+          <span class="btn-icon" aria-hidden="true">✿</span>
+          <span>Open Your Flowers</span>
+        </button>
+      </section>
+    </main>
+
+    <!-- Whispering poetic subtitles shown during the ~11.5s bloom -->
+    <p id="whisper-caption" class="whisper-line" aria-live="polite"></p>
+
+    <!-- Stage 2: Minimal Controls & Bottom Note -->
+    <div id="bouquet-hud" class="bouquet-hud" aria-hidden="true">
+      <nav class="hud-actions" aria-label="Animation controls">
+        <button
+          id="btn-replay"
+          class="hud-btn"
+          type="button"
+          title="Replay animation"
+          aria-label="Replay animation"
+        >
+          ↻
+        </button>
+        <button
+          id="btn-letter"
+          class="hud-btn"
+          type="button"
+          title="Read letter again"
+          aria-label="Read letter again"
+        >
+          ✉
+        </button>
+        <button
+          id="btn-save"
+          class="hud-btn"
+          type="button"
+          title="Save keepsake image"
+          aria-label="Save keepsake image"
+        >
+          ↓
+        </button>
+        <button
+          id="btn-audio"
+          class="hud-btn"
+          type="button"
+          title="Mute or unmute music"
+          aria-label="Mute or unmute music"
+          aria-pressed="false"
+        >
+          ♪
+        </button>
+      </nav>
+
+      <footer class="bouquet-caption">
+        <p id="bouquet-dedication" class="dedication-text"></p>
+        <p class="drag-hint">tap to call a butterfly · drag to rotate 3D</p>
+      </footer>
+    </div>
+
+    <script src="config.js" defer></script>
+    <script src="audio.js" defer></script>
+    <script src="bouquet.js" defer></script>
+    <script src="app.js" defer></script>
+  </body>
+</html>
